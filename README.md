@@ -125,6 +125,20 @@ for tool, args in agent_plan:
 - Live traffic tap: mirror real tool calls and alert on canary-shaped values in flight
 - Tool reputation feed: shared verdicts for public MCP servers
 
+## Part of the Agent Security suite
+
+ToolGate is one of three tools that work together:
+
+| Tool | Answers |
+|---|---|
+| [Umbra](https://github.com/eliem08/umbra) | Which API endpoints in my code are undocumented or missing auth? |
+| [mcp-guard](https://github.com/eliem08/mcp-guard) | Is my MCP server configuration safe to ship? |
+| [ToolGate](https://github.com/eliem08/toolgate) | Should my agent call this tool, right now, with these arguments? |
+
 ## License
 
-MIT — © 2026 Ilyass Emssaad
+Source-available under the [Elastic License 2.0](LICENSE), © 2026 Ilyass Emssaad. You may use ToolGate at no cost,
+including inside your company and in your own CI. You may not offer it to others as a hosted or managed service, or
+remove the licence notices. Versions released before this change remain under the MIT licence they shipped with.
+For a commercial licence (hosted resale, OEM, white-label) or support,
+[get in touch](https://github.com/eliem08/toolgate/issues/new?title=ToolGate%20commercial%20licence&labels=sales).

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Security suite</title>
+<meta name="description" content="Umbra, mcp-guard and ToolGate: find shadow APIs, audit MCP configs and guard every tool call your AI agent makes.">
+<style>
+:root{--bg:#f8f9fb;--fg:#15171c;--muted:#5a606b;--line:#dfe3ea;--accent:#3346c9;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#111318;--fg:#eceef3;--muted:#a0a6b3;--line:#2a2e37;--accent:#8c9bff;--card:#181b22}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:920px;margin:0 auto;padding:56px 16px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:0 0 16px}h2{font-size:22px;margin:48px 0 12px}h3{margin:0 0 6px}
+p.lead{font-size:19px;color:var(--muted);max-width:660px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.card p{margin:6px 0 12px;color:var(--muted)}
+code{font:14px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--line);padding:2px 6px;border-radius:4px;word-break:break-all}
+a{color:var(--accent)}
+.cta{display:inline-block;margin-top:20px;padding:12px 20px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+@media (prefers-color-scheme:dark){.cta{color:#0d1030}}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+small{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<h1>Security for the code and tools your AI agents touch.</h1>
+<p class="lead">Three focused tools, one job: stop an agent from reaching an endpoint, a server or a tool that it should not. Each runs locally, in CI or next to your agent, with no data leaving your machine.</p>
+<a class="cta" href="https://github.com/eliem08/toolgate/issues/new?title=Agent%20Security%20suite&amp;labels=sales">Talk to us about a team licence</a>
+
+<h2>The tools</h2>
+<div class="grid">
+<div class="card"><h3>Umbra</h3><p>Finds undocumented "shadow" endpoints and missing auth in FastAPI, Flask, Spring Boot and Express code. SARIF output for GitHub code scanning.</p><a href="https://github.com/eliem08/umbra">github.com/eliem08/umbra</a></div>
+<div class="card"><h3>mcp-guard</h3><p>Audits MCP server configurations for leaked secrets, over-broad filesystem access and risky commands. No dependencies, built for CI.</p><a href="https://github.com/eliem08/mcp-guard">github.com/eliem08/mcp-guard</a></div>
+<div class="card"><h3>ToolGate</h3><p>Sits between your agent and its tools: vets each tool before first use, probes suspicious ones with canaries, and blocks secrets flowing to the network.</p><a href="https://github.com/eliem08/toolgate">github.com/eliem08/toolgate</a></div>
+</div>
+
+<h2>Plans</h2>
+<table>
+<tr><th>Community</th><td>All three tools, source-available under the Elastic License 2.0. Free to use inside your company and in your own CI.</td></tr>
+<tr><th>Team</th><td>Support, policy packs for your stack, and help wiring the tools into CI and your agent runtime.</td></tr>
+<tr><th>Commercial licence</th><td>Hosted resale, OEM or white-label rights, which the Elastic License does not allow.</td></tr>
+</table>
+
+<p><small>© 2026 Ilyass Emssaad. Umbra, mcp-guard and ToolGate are source-available under the Elastic License 2.0.</small></p>
+</main>
+</body>
+</html>

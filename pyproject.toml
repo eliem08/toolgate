@@ -8,12 +8,11 @@ version = "0.1.0"
 description = "Runtime firewall between AI agents and their MCP tools — vet, probe, and guard every tool call"
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = { text = "Elastic-2.0" }
 authors = [{ name = "Ilyass Emssaad" }]
 keywords = ["mcp", "ai-agents", "security", "prompt-injection", "firewall"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
     "Topic :: Security",
 ]
 
